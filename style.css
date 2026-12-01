@@ -1,0 +1,24 @@
+/* Emberfall — page chrome around the canvas. The game itself is the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10140f; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage { width: min(1280px, 100vw); }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #5d8a43;
+  cursor: crosshair;
+}
+.caption {
+  margin: 8px 4px 0;
+  color: #b9c4ae;
+  font-size: 13px;
+  text-align: center;
+}
